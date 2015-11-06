@@ -2,8 +2,17 @@
 
 # SDK Installation and Integration
 
-1. Install the Pyze SDK into your project using Gradle (preferred) or manually.
+We offer a simple process to enable your iOS and Android applications to work with the Pyze Intelligence Platform. This guide is intended to help mobile app publishers quickly integrate the Pyze SDK with their apps and get up and running in a matter of minutes.  
 
-2. Add code in your app to initialize the Pyze SDK 
+## Integration Steps
+Enabling the Pyze SDK involves three simple steps:
 
-3. Track Pyze events and custom events in your app
+1.	[Obtain a platform specific Pyze App key for your application] (http://growth.pyze.com/)
+2.	[Integrate the Pyze SDK for Android] 
+3.	Add Pyze Event Tracking & Custom Events to your application
+
+##SDK Methodology
+Both the iOS and Android SDKs are optimized to run natively. They have been developed using the same integration model.  Our goal in SDK design has been is to maximize understanding of the native experience for each supported platform.  Towards this end, we have optimized the SDKs for each platform to collect the richest data possible and where possible we have maintained parity in the metrics that are collected.  
+
+##Testing Integration
+After a successful integration, application data will be visible in the Intelligence Platform in a matter of seconds.  Pyze automatically begins to monitor key application activities like launches, screen usage, and transitions.  However, when tracking events specific to your application, we recommend a few checks to ensure all tracked events were formatted properly and are reporting.  We’ll take care of the rest!
