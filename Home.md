@@ -8,7 +8,7 @@ We offer a simple process to enable your iOS and Android applications to work wi
 Enabling the Pyze SDK involves three simple steps:
 
 1.	[Obtain a platform specific Pyze App key for your application] (http://growth.pyze.com/)
-2.	[Integrate the Pyze SDK for Android] 
+2.	Integrate the Pyze SDK for Android via [Gradle] (https://github.com/pyze/Android-Library/wiki/1.-Gradle-Integration) or [Manually](https://github.com/pyze/Android-Library/wiki/2.-Manual-Integration)
 3.	Add Pyze Event Tracking & Custom Events to your application
 
 ##SDK Methodology
