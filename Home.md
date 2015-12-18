@@ -1,4 +1,7 @@
-![](https://camo.githubusercontent.com/6903e632c33c93f5242005357413e2dc3910245d/687474703a2f2f70797a652e636f6d2f696d616765732f70797a652d686f72697a6f6e74616c2d636f6c6f722d5247422e737667)
+<img src="http://pyze.com/images/pyze-horizontal-color-RGB.svg" height="90" alt="Pyze"/>
+
+# Pyze Android-Library
+
 
 # SDK Installation and Integration
 
